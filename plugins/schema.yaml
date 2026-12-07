@@ -6,6 +6,32 @@ homepage: https://fluxcd.io
 source: https://github.com/fluxcd/flux-schema
 bin: flux-schema
 versions:
+  - version: 0.18.1
+    platforms:
+      - os: darwin
+        arch: amd64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_darwin_amd64.tar.gz
+        checksum: sha256:d3d2ae67cb79f7bc9e9453fcb4739f40536fec866de5e477713f281e94917d87
+      - os: darwin
+        arch: arm64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_darwin_arm64.tar.gz
+        checksum: sha256:0c369947ccfa080e989f25898aa8302ec0e551e6d3d0a58dfa89a8735c02e848
+      - os: linux
+        arch: amd64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_linux_amd64.tar.gz
+        checksum: sha256:35cc7d9f48defb6f433af6583604ee426a25572aedbb9614cbc6b40856f58057
+      - os: linux
+        arch: arm64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_linux_arm64.tar.gz
+        checksum: sha256:62b0de83f3814454b0707461caca4f182c91eca2b18d7cb8d299cebd9a82e93b
+      - os: windows
+        arch: amd64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_windows_amd64.zip
+        checksum: sha256:50ee503227b84d4b698e206deed9516b0e28ea6c2f4f9233cf36f9c4fc9e4f50
+      - os: windows
+        arch: arm64
+        url: https://github.com/fluxcd/flux-schema/releases/download/v0.18.1/flux-schema_0.18.1_windows_arm64.zip
+        checksum: sha256:d919a16609148307fccb7c3b006658338d861ab1aa7d8e31c6122b94b00e6f85
   - version: 0.18.0
     platforms:
       - os: darwin
