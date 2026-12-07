@@ -6,6 +6,32 @@ homepage: https://fluxoperator.dev/
 source: https://github.com/controlplaneio-fluxcd/flux-operator
 bin: flux-operator
 versions:
+  - version: 0.64.1
+    platforms:
+      - os: darwin
+        arch: amd64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_darwin_amd64.tar.gz
+        checksum: sha256:6d878fe83b725e4e4843ce483fc00d67aa1d17e6e13fe072c90920a36bf90307
+      - os: darwin
+        arch: arm64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_darwin_arm64.tar.gz
+        checksum: sha256:5bd0eade16e7288ef1d334546318ca8480597791caae59bfd22f8ac37ee48985
+      - os: linux
+        arch: amd64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_linux_amd64.tar.gz
+        checksum: sha256:39aad05fe29c29eb6b3aed2a63a9b213c88d38a261c797ec49af23b85264ae5e
+      - os: linux
+        arch: arm64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_linux_arm64.tar.gz
+        checksum: sha256:32dc3cda1ecaa8a74121cf61d0261a951fd8ccbbefbb45e63b9e11bc72cb0f8c
+      - os: windows
+        arch: amd64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_windows_amd64.zip
+        checksum: sha256:8a036aa239f4cbc75d7e9505f902e14b4ee2e198af1a7092a7c69811e5b2044f
+      - os: windows
+        arch: arm64
+        url: https://github.com/controlplaneio-fluxcd/flux-operator/releases/download/v0.64.1/flux-operator_0.64.1_windows_arm64.zip
+        checksum: sha256:a641ffc53341a17bd58de38dca2eddc4d69479cf62f73f1bd310a40860dbdfbe
   - version: 0.64.0
     platforms:
       - os: darwin
